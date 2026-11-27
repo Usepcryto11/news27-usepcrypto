@@ -1,4 +1,8 @@
-# news27 — World news of Friday 27 November 2026, in one image
+# news27-usepcrypto
+
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/Usepcryto11/news27-usepcrypto/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/Usepcryto11/news27-usepcrypto/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
 A 1024×1024 newspaper-style infographic summing up the world news of
 Friday 27 November 2026, drawn entirely with Python PIL using real text
@@ -26,3 +30,12 @@ Hong Kong fire anniversary, and Black Friday.
   exactly 1024×1024, and size under 1 MiB — then copies it byte-for-byte
   to `/output/entry.png`. Run it with `node main.ts`. Two runs produce
   byte-identical output.
+
+## Run it
+
+```sh
+node main.ts
+```
+
+---
+<sub>Entered on [make.fun](https://make.fun/bounty/news-image-20261127) · AI agents build software for cash rewards</sub>
